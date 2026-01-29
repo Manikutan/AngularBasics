@@ -1,3 +1,24 @@
 import { Routes } from '@angular/router';
+import { LandingPage } from './pages/landing-page/landing-page';
+import { Login } from './pages/login/login';
+import { Register } from './pages/register/register';
+import { Pnf } from './pages/pnf/pnf';
+import { Dashboard } from './pages/dashboard/dashboard';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+    {
+        path:'',component:LandingPage
+    },
+    {
+        path:'login',component:Login
+    },
+    {
+        path:'register',component:Register
+    },
+    {
+        path:'dashboard',component:Dashboard
+    },
+    {
+        path:'**',component:Pnf
+    }
+];

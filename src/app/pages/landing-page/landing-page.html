@@ -1,0 +1,33 @@
+<div class="row vh-100">
+    <div class="col-2"></div>
+    <div class="col-8">
+        <div class="card text-center mt-5 bg-dark">
+            <h1><span class="text-light">angular </span><span class="text-warning">INTRODUCTION</span></h1>
+            <div class="text-light">
+                <h4>{{dataBinding}}</h4><br>
+                <h6>{{version}}</h6><br>
+
+                <img [src]="imgURL" style="height: 50px;width: 50px;" alt="">
+            </div>
+
+            <div class="text-center">
+                @if(isStatus){
+                <button (click)="btnclick()" class="btn btn-outline-warning w-25 m-5">Begin!!!</button><br>
+                }
+                <input (change)="getDetes($event)" type="text" class="border-warning text-light">
+                <hr>
+                <input #inputdata (change)="getName(inputdata)" type="text" class="border-warning text-light">
+                @for (item of todos; track $index) {
+                <h2 class="text-light">{{item.todo}}</h2>
+
+                <h6 class="text-light">{{item.completed}}</h6>
+                }
+            </div>
+
+        </div>
+    </div>
+    <div class="col-2">
+
+
+    </div>
+</div>

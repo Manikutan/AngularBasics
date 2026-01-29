@@ -1,0 +1,21 @@
+<div class="row m-5 vh-100">
+    <div class="col-4"></div>
+    <div class="col-4 ms-3 me-3">
+
+        <div class="card text-center shadow">
+            <div class="card-header mb-3">Register</div>
+            <form (ngSubmit)="register()" class="me-2 ms-2">
+                <input [(ngModel)]="user.username" name="username" class="form-control me-2 mb-3 border-success" type="text"
+                    placeholder="User Name" />
+                <input [(ngModel)]="user.email" name="email" class="form-control me-2 border-success" type="email"
+                    placeholder="Email" />
+                <input [(ngModel)]="user.password"name="password" class="form-control me-2 mt-3 mb-3 border-success" type="password"
+                    placeholder="Password" />
+                <button class="btn btn-outline-success" type="submit">Register</button>
+            </form>
+
+            <h6 class="mt-3">Already registered? <a href="/login">LOGIN</a></h6>
+        </div>
+    </div>
+    <div class="col-4"></div>
+</div>
